@@ -35,6 +35,10 @@ uv run --python 3.12 python -m mcp_server.server
 
 Set `INTEGRATION_AGENT_DB` in the MCP host environment to the same database path used by the mock API. The MCP server does not expose fix, replay, or other mutation tools.
 
+## Agent configuration
+
+Milestone 3 adds the investigation loop as a Python component; the API endpoint that starts it arrives in milestone 4. To configure its OpenAI-compatible client, set `LLM_BASE_URL`, `LLM_MODEL`, and `LLM_API_KEY` in the process environment. The agent tests use a fake LLM and do not require these values.
+
 ## Try a delivery
 
 Create an order (normal delivery by default):
